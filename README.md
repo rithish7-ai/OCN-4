@@ -14,7 +14,7 @@ To simulate a WDM system using Python and analyze channel separation and inserti
 
 ## Formula:
 "Insertion Loss (dB)"=P_in-P_out
-"Channel Spacing"=Δλ
+"Channel Spacing"=Δλ.
 
 ## 1
 ## Setup Environment
